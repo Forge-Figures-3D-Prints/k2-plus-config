@@ -22,12 +22,21 @@ Stock values come from Guilouz's [extracted K2 Plus firmware](https://github.com
 | `Tn_retrude`: retract after cut (mm) | `box.cfg` | -20 | -10 |
 | Quit-material retract, `G0 E-40 F360` | `gcode_macro.cfg` | -40 mm at 360 | `G0 E-10 F360` |
 
-## Using these files
+## Importing to the printer
 
-1. Back up the printer's current config before changing anything.
-2. Compare against the stock files for your firmware version to see exactly what differs.
-3. Copy only the settings you need, and restart Klipper after each change.
-4. Test a short print and a filament change before trusting a longer job.
+These steps use the Fluidd web UI on the printer. Other Klipper web UIs such as Mainsail work the same way.
+
+1. **Back up first.** In the Configuration tab, copy the current `box.cfg` and `gcode_macro.cfg` into a text file or download them. Keep your `printer.cfg` too.
+2. **Check the firmware matches.** These files come from the F008 firmware (March 2023). If your printer's stock `box.cfg` or `gcode_macro.cfg` differs, don't replace the whole file. Change only the lines in the table above.
+3. **Replace the files.** In the Configuration tab, open `box.cfg`, paste in this repo's version, and save. Repeat for `gcode_macro.cfg`. Check that `printer.cfg` still includes both files.
+4. **Restart Klipper.** Use Save & Restart, or Restart Klipper from the Fluidd menu.
+5. **Check for config errors.** Klipper reports errors in the console after a restart. If it won't start, restore the backed-up files and restart again.
+6. **Test before a real print.** Run a short filament change and check the retract length and speed.
+
+To change only the two values from the table, edit these lines in your existing files instead of replacing them:
+
+- `box.cfg`: `Tn_retrude: -20`
+- `gcode_macro.cfg`: the `G0 E-40 F360` line in `QUIT_MATERIAL_RETRUDE_MATERIAL`
 
 ## Changelog
 
