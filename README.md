@@ -11,11 +11,18 @@ Klipper configuration for a Creality K2 Plus running a **DXC2 extruder upgrade**
 | [`box.cfg`](box.cfg) | Filament box (material changer): cut position, retract after cut, extrude and flush temperatures and speeds, wipe and clean positions, and the `M8200` macro that drives the box. |
 | [`gcode_macro.cfg`](gcode_macro.cfg) | Printer macros: load and quit filament, pause and resume, print start and end, fan control, bed mesh and Z calibration, and maintenance helpers. |
 
+## Stock firmware reference
+
+The stock versions of these files are not copied into this repo. They are Creality's firmware, so use the extracted copies in Guilouz's repo instead:
+
+- [`box.cfg`](https://github.com/Guilouz/Creality-K2Plus-Extracted-Firmwares/blob/main/Firmware/usr/share/klipper/config/F008_CR0CN240319C13_1/box.cfg)
+- [`gcode_macro.cfg`](https://github.com/Guilouz/Creality-K2Plus-Extracted-Firmwares/blob/main/Firmware/usr/share/klipper/config/F008_CR0CN240319C13_1/gcode_macro.cfg)
+
+These are from the F008 firmware (March 2023). Check the firmware version on your own printer, because stock values can change between releases.
+
 ## Retraction
 
 The DXC2 upgrade changes the filament path, so two retraction values differ from stock.
-
-Stock values come from Guilouz's [extracted K2 Plus firmware](https://github.com/Guilouz/Creality-K2Plus-Extracted-Firmwares/tree/main/Firmware/usr/share/klipper/config/F008_CR0CN240319C13_1) (`F008_CR0CN240319C13_1`, the same config set these files come from). Check the firmware version on your own printer, because stock values can change between releases.
 
 | Setting | File | Current | Stock |
 |---|---|---|---|
