@@ -13,22 +13,14 @@ Klipper configuration for a Creality K2 Plus running a **DXC2 extruder upgrade**
 
 ## Retraction
 
-The DXC2 upgrade changes the filament path, so the retraction values differ from stock. These are the values that control retraction and filament pull-back.
+The DXC2 upgrade changes the filament path, so two retraction values differ from stock.
 
 Stock values come from Guilouz's [extracted K2 Plus firmware](https://github.com/Guilouz/Creality-K2Plus-Extracted-Firmwares/tree/main/Firmware/usr/share/klipper/config/F008_CR0CN240319C13_1) (`F008_CR0CN240319C13_1`, the same config set these files come from). Check the firmware version on your own printer, because stock values can change between releases.
 
 | Setting | File | Current | Stock |
 |---|---|---|---|
 | `Tn_retrude`: retract after cut (mm) | `box.cfg` | -20 | -10 |
-| `Tn_retrude_velocity`: retract speed (mm/min) | `box.cfg` | 600 | 600 |
-| `buffer_empty_len`: buffer pull-back allowance (mm) | `box.cfg` | 30 | 30 |
 | Quit-material retract, `G0 E-40 F360` | `gcode_macro.cfg` | -40 mm at 360 | `G0 E-10 F360` |
-| `PAUSE` extrude, `variable_extrude` (mm) | `gcode_macro.cfg` | 2.0 | 2.0 |
-| `PAUSE_EXTERNAL` retract, `G1 E-1.0 F180`, then `E-{E} F360` | `gcode_macro.cfg` | 1.0, then 2.0 at 360 | same |
-| `FIRST_FLOOR_PAUSE` retract, `variable_extrude` at `F300` | `gcode_macro.cfg` | 2.0 at 300 | same |
-| `RESUME_EXTERNAL` prime, `PAUSE extrude + 80` (mm) | `gcode_macro.cfg` | 82 | same |
-
-Changed from stock: `Tn_retrude` (-10 to -20) and the quit-material retract (E-10 to E-40). Everything else in the table matches stock.
 
 ## Using these files
 
