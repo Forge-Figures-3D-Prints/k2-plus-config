@@ -1,6 +1,6 @@
-# K2 Plus Klipper config
+# K2 Plus DXC2 upgrade kit: Klipper config
 
-Klipper configuration for a Creality K2 Plus running a **DXC2 extruder upgrade**, kept in git so every change to the printer's settings is tracked, reviewable and reversible.
+Klipper configuration for a Creality K2 Plus with the **DXC2 extruder upgrade kit** installed. It's kept in git so every change to the printer's settings is tracked, reviewable and reversible.
 
 > Maintained by [Forge & Figures 3D Prints](https://github.com/Forge-Figures-3D-Prints). These are working files from one machine. Read them before copying anything onto your own printer.
 
